@@ -14,7 +14,7 @@ I’m passionate about building clean, efficient, and user-friendly web solution
 ---
 
 ## 📚 Education  
-- **B.Tech (3rd Year)** – Techno India University (2025)  
+- ** BCA ** – Techno India University (2025)  
 - **Higher Secondary (XII)** – GD Goenka Public School, 73.6% (2022)  
 - **Secondary (X)** – Delhi Public School, 77.4% (2020)  
 
